@@ -416,44 +416,6 @@ export function App() {
               </label>
 
               <div className="field">
-                <span className="field-label">Mostre</span>
-                <div className="segmented segmented--3">
-                  <button
-                    type="button"
-                    className={`seg-btn ${sampleChoice === 'photo' ? 'seg-btn--active' : ''}`}
-                    onClick={() => {
-                      setSampleChoice('photo');
-                      setImageUrl(samplePhotoUrl);
-                      updateSpec({ photoZoom: 1, photoOffsetX: 0, photoOffsetY: 0, selectedSwatchIndex: null });
-                    }}
-                  >
-                    Foto
-                  </button>
-                  <button
-                    type="button"
-                    className={`seg-btn ${sampleChoice === 'cover' ? 'seg-btn--active' : ''}`}
-                    onClick={() => {
-                      setSampleChoice('cover');
-                      setImageUrl(sampleCoverUrl);
-                      updateSpec({ photoZoom: 1, photoOffsetX: 0, photoOffsetY: 0, selectedSwatchIndex: null });
-                    }}
-                  >
-                    Coperta
-                  </button>
-                  <button
-                    type="button"
-                    className={`seg-btn ${sampleChoice === 'none' ? 'seg-btn--active' : ''}`}
-                    onClick={() => {
-                      setSampleChoice('none');
-                      setImageUrl('');
-                    }}
-                  >
-                    Fara
-                  </button>
-                </div>
-              </div>
-
-              <div className="field">
                 <span className="field-label">Potrivire</span>
                 <div className="segmented segmented--2">
                   <button
@@ -468,14 +430,14 @@ export function App() {
                     className={`seg-btn ${spec.photoFit === 'contain' ? 'seg-btn--active' : ''}`}
                     onClick={() => updateSpec({ photoFit: 'contain', photoZoom: 1, photoOffsetX: 0, photoOffsetY: 0 })}
                   >
-                    Intreaga
+                    Potriveste
                   </button>
                 </div>
               </div>
 
               {spec.template === 'post' && (
                 <div className="field">
-                  <span className="field-label">Incadrare</span>
+                  <span className="field-label">Rama</span>
                   <div className="segmented segmented--2">
                     <button
                       type="button"
@@ -498,7 +460,18 @@ export function App() {
               <div className="field">
                 <div className="field-row-label">
                   <label className="field-label" htmlFor="f-zoom">Zoom</label>
-                  <span className="mono-num">{spec.photoZoom.toFixed(2)}×</span>
+                  <div className="field-row-meta">
+                    {(spec.photoZoom !== 1 || spec.photoOffsetX !== 0 || spec.photoOffsetY !== 0) && (
+                      <button
+                        type="button"
+                        className="clear-link"
+                        onClick={() => updateSpec({ photoZoom: 1, photoOffsetX: 0, photoOffsetY: 0 })}
+                      >
+                        Reseteaza
+                      </button>
+                    )}
+                    <span className="mono-num">{spec.photoZoom.toFixed(2)}×</span>
+                  </div>
                 </div>
                 <input
                   id="f-zoom"
@@ -544,15 +517,43 @@ export function App() {
                 </div>
               </div>
 
-              {(spec.photoZoom !== 1 || spec.photoOffsetX !== 0 || spec.photoOffsetY !== 0) && (
-                <button
-                  type="button"
-                  className="rate-btn"
-                  onClick={() => updateSpec({ photoZoom: 1, photoOffsetX: 0, photoOffsetY: 0 })}
-                >
-                  Reseteaza pozitia
-                </button>
-              )}
+              <div className="field">
+                <span className="field-label">Mostre</span>
+                <div className="segmented segmented--3">
+                  <button
+                    type="button"
+                    className={`seg-btn ${sampleChoice === 'photo' ? 'seg-btn--active' : ''}`}
+                    onClick={() => {
+                      setSampleChoice('photo');
+                      setImageUrl(samplePhotoUrl);
+                      updateSpec({ photoZoom: 1, photoOffsetX: 0, photoOffsetY: 0, selectedSwatchIndex: null });
+                    }}
+                  >
+                    Foto
+                  </button>
+                  <button
+                    type="button"
+                    className={`seg-btn ${sampleChoice === 'cover' ? 'seg-btn--active' : ''}`}
+                    onClick={() => {
+                      setSampleChoice('cover');
+                      setImageUrl(sampleCoverUrl);
+                      updateSpec({ photoZoom: 1, photoOffsetX: 0, photoOffsetY: 0, selectedSwatchIndex: null });
+                    }}
+                  >
+                    Coperta
+                  </button>
+                  <button
+                    type="button"
+                    className={`seg-btn ${sampleChoice === 'none' ? 'seg-btn--active' : ''}`}
+                    onClick={() => {
+                      setSampleChoice('none');
+                      setImageUrl('');
+                    }}
+                  >
+                    Fara
+                  </button>
+                </div>
+              </div>
             </div>
           )}
 

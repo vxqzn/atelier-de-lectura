@@ -1,13 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
-  <rect width="180" height="180" fill="#faf7f2" />
-  <rect x="14" y="14" width="152" height="152" fill="none" stroke="#d6cbbd" stroke-width="2" />
-  <text
-    x="90"
-    y="112"
-    text-anchor="middle"
-    font-family="Georgia, 'Times New Roman', serif"
-    font-size="88"
-    fill="#2c241e"
-  >A</text>
-  <circle cx="90" cy="138" r="5" fill="#9c6644" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Bookmark ribbon -->
+  <path
+    d="M82 102 V124 L91 116 L100 124 V102 Z"
+    fill="#E2B466"
+    stroke="#2C241E"
+    stroke-width="5"
+    stroke-linejoin="round"
+  />
+  <!-- Plump rounded hardcover body -->
+  <rect
+    x="22"
+    y="14"
+    width="84"
+    height="96"
+    rx="14"
+    fill="#B86F52"
+    stroke="#2C241E"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  <!-- Rounded darker spine strip on left -->
+  <path
+    d="M36 14 H42 V86 H22 V28 A14 14 0 0 1 36 14 Z"
+    fill="#8D4E37"
+    stroke="#2C241E"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  <!-- Cream page block tucked along bottom -->
+  <path
+    d="M22 86 A11 11 0 0 1 33 75 H106 V96 A14 14 0 0 1 92 110 H36 A14 14 0 0 1 22 96 Z"
+    fill="#FFFDF9"
+    stroke="#2C241E"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  <!-- Subtle warm page rule -->
+  <line x1="35" y1="93" x2="96" y2="93" stroke="#DDD1C0" stroke-width="3.5" stroke-linecap="round" />
+  <!-- Cute chibi face centered on cover -->
+  <ellipse cx="56" cy="54" rx="5.5" ry="3.5" fill="#E8A392" />
+  <ellipse cx="90" cy="54" rx="5.5" ry="3.5" fill="#E8A392" />
+  <circle cx="61" cy="46" r="4" fill="#2C241E" />
+  <circle cx="85" cy="46" r="4" fill="#2C241E" />
+  <circle cx="62.2" cy="44.6" r="1.3" fill="#FFFDF9" />
+  <circle cx="86.2" cy="44.6" r="1.3" fill="#FFFDF9" />
+  <path
+    d="M68 51 Q73 57 78 51"
+    fill="none"
+    stroke="#2C241E"
+    stroke-width="3.8"
+    stroke-linecap="round"
+  />
 </svg>

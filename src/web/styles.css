@@ -197,6 +197,12 @@ body {
   align-items: center;
 }
 
+.field-row-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
 .field-label {
   font-size: 0.72rem;
   font-weight: 600;
