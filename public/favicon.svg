@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <rect width="180" height="180" fill="#faf7f2" />
+  <rect x="14" y="14" width="152" height="152" fill="none" stroke="#d6cbbd" stroke-width="2" />
+  <text
+    x="90"
+    y="112"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="88"
+    fill="#2c241e"
+  >A</text>
+  <circle cx="90" cy="138" r="5" fill="#9c6644" />
+</svg>
